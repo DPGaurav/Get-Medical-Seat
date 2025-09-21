@@ -1,0 +1,849 @@
+[
+  {
+    "id": 25,
+    "name": "Amaltas Institute of Medical Sciences",
+    "city": "Dewas",
+    "type": "Private",
+    "courses": [
+      "MBBS"
+    ],
+    "details": "Established in 2016, this private college offers MBBS courses with an intake of around 250 students.",
+    "contact": "",
+    "email": "",
+    "address": "Dewas, Madhya Pradesh",
+    "image": "./assets/images/AIMS.avif"
+  },
+  {
+    "id": 26,
+    "name": "Chirayu Medical College and Hospital",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "MBBS",
+      "BPT"
+    ],
+    "details": "Established in 2011, reputed private institution in Bhopal offering MBBS with intake of about 250 seats.",
+    "contact": "",
+    "email": "",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/CMCH.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Index Medical College Hospital & Research Centre",
+    "city": "Indore",
+    "type": "Private",
+    "courses": [
+      "MBBS"
+    ],
+    "details": "One of the largest private medical institutions in Indore, established in 2007 with about 250 MBBS seats.",
+    "contact": "",
+    "email": "",
+    "address": "Indore, Madhya Pradesh",
+    "image": "./assets/images/IMCHRC.jpg"
+  },
+  {
+    "id": 28,
+    "name": "L. N. Medical College and Research Centre",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "MBBS"
+    ],
+    "details": "Prominent private college in Bhopal, established under LNCT Group in 2009, with roughly 250 MBBS seats.",
+    "contact": "",
+    "email": "",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/LNMCRC.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Peoples College of Medical Sciences and Research Centre",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "MBBS",
+      "BDS",
+      "BPT"
+    ],
+    "details": "Established in 2005, part of People’s University, offers MBBS with around 250 seats.",
+    "contact": "",
+    "email": "",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/PCMSRC.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Ruxmaniben Deepchand Gardi Medical College",
+    "city": "Ujjain",
+    "type": "Private",
+    "courses": [
+      "MBBS"
+    ],
+    "details": "One of MP’s oldest private medical colleges (est. 2001), in Ujjain, with around 150 MBBS seats.",
+    "contact": "",
+    "email": "",
+    "address": "Ujjain, Madhya Pradesh",
+    "image": "./assets/images/RDGMC (2).jpg"
+  },
+  {
+    "id": 31,
+    "name": "Sri Aurobindo Medical College and Postgraduate Institute",
+    "city": "Indore",
+    "type": "Private",
+    "courses": [
+      "MBBS",
+      "BDS"
+    ],
+    "details": "Established in 2003 in Indore; private medical college with around 250 MBBS seats.",
+    "contact": "",
+    "email": "",
+    "address": "Indore, Madhya Pradesh",
+    "image": "./assets/images/SAMC.jpg"
+  },
+  {
+    "id": 32,
+    "name": "Mahaveer Institute of Medical Sciences & Research",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "MBBS"
+    ],
+    "details": "Newer private college in Bhopal (est. 2020) offering MBBS with approximately 150 seats.",
+    "contact": "",
+    "email": "",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/mahavir-institute-of-medical-sciences.avif"
+  },
+  {
+    "id": 33,
+    "name": "LNCT Medical College & Sewakunj Hospital",
+    "city": "Indore",
+    "type": "Private",
+    "courses": [
+      "MBBS"
+    ],
+    "details": "Established in 2021 under LNCT Group in Indore; about 150 MBBS seats are offered.",
+    "contact": "",
+    "email": "",
+    "address": "Indore, Madhya Pradesh",
+    "image": "./assets/images/LNCTMC.jpg"
+  },
+  {
+    "id": 34,
+    "name": "Ram Krishna Medical College Hospital & Research Centre",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "MBBS"
+    ],
+    "details": "Recently opened in 2023 in Bhopal, this private medical college offers around 150 MBBS seats.",
+    "contact": "",
+    "email": "",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/RKMCH.jpg"
+  },
+  {
+    "id": 35,
+    "name": "Sukh Sagar Medical College and Hospital",
+    "city": "Jabalpur",
+    "type": "Private",
+    "courses": [
+      "MBBS"
+    ],
+    "details": "Established in 2021 in Jabalpur; private medical college offering approximately 150 MBBS seats.",
+    "contact": "",
+    "email": "",
+    "address": "Jabalpur, Madhya Pradesh",
+    "image": "./assets/images/SSMC.jpg"
+  },
+  {
+    "id": 36,
+    "name": "Advanced Institute of Medical Sciences and Research Centre",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "MBBS"
+    ],
+    "details": "Established in 2016, located in Bhopal offering approximately 150 MBBS seats.",
+    "contact": "",
+    "email": "",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/Advanced-Institute-of-Medical-Sciences-and-Research-Centre-Bhopal.webp"
+  },
+  {
+    "id": 37,
+    "name": "Modern Institute of Medical Sciences",
+    "city": "Indore",
+    "type": "Private",
+    "courses": [
+      "MBBS"
+    ],
+    "details": "Established in 2015 in Indore; private college with about 150 MBBS seats.",
+    "contact": "",
+    "email": "",
+    "address": "Indore, Madhya Pradesh",
+    "image": "./assets/images/MIMS.jpg"
+  },
+  {
+    "id": 38,
+    "name": "Sakshi Medical College & Research Centre",
+    "city": "Guna",
+    "type": "Private",
+    "courses": [
+      "MBBS"
+    ],
+    "details": "Established in 2016 in Guna; private medical college offering approximately 150 MBBS seats.",
+    "contact": "",
+    "email": "",
+    "address": "Guna, Madhya Pradesh",
+    "image": "./assets/images/Sakshi-Medical-College-Guna.webp"
+  },
+  {
+    "id": 39,
+    "name": "Bhabha College of Dental Sciences",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "BDS"
+    ],
+    "details": "Established 2008–09, offers approximately 100 BDS seats.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/BCDS.jpg"
+  },
+  {
+    "id": 40,
+    "name": "College of Dental Sciences and Hospital, Indore",
+    "city": "Indore",
+    "type": "Private",
+    "courses": [
+      "BDS"
+    ],
+    "details": "Established 1999, offers approximately 60 BDS seats.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Indore, Madhya Pradesh",
+    "image": "./assets/images/college-of-dental-sciences-indore.jpg"
+  },
+  {
+    "id": 41,
+    "name": "Guru Gobind Singh College of Dental Science and Research Centre",
+    "city": "Burhanpur",
+    "type": "Private",
+    "courses": [
+      "BDS"
+    ],
+    "details": "Established 2006–07, offers approximately 100 BDS seats.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Burhanpur, Madhya Pradesh",
+    "image": "./assets/images/GGSCDSRC.jpg"
+  },
+  {
+    "id": 42,
+    "name": "Hitkarini Dental College and Hospital",
+    "city": "Jabalpur",
+    "type": "Private",
+    "courses": [
+      "BDS"
+    ],
+    "details": "Established 2005–06, offers approximately 60 BDS seats.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Jabalpur, Madhya Pradesh",
+    "image": "./assets/images/HDCH.jpg"
+  },
+  {
+    "id": 43,
+    "name": "Index Institute of Dental Sciences",
+    "city": "Indore",
+    "type": "Private",
+    "courses": [
+      "BDS"
+    ],
+    "details": "Established 2012–13, offers approximately 100 BDS seats.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Indore, Madhya Pradesh",
+    "image": "./assets/images/Index-Institute-of-Dental-Sciences-Indore-MP.jpg"
+  },
+  {
+    "id": 44,
+    "name": "Institute of Dental Education and Advance Studies",
+    "city": "Gwalior",
+    "type": "Private",
+    "courses": [
+      "BDS"
+    ],
+    "details": "Established 2008–09, offers approximately 100 BDS seats.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Gwalior, Madhya Pradesh",
+    "image": "./assets/images/IDEAS.jpg"
+  },
+  {
+    "id": 45,
+    "name": "Maharana Pratap College of Dentistry and Research Centre",
+    "city": "Gwalior",
+    "type": "Private",
+    "courses": [
+      "BDS"
+    ],
+    "details": "Established 2003–04, offers approximately 100 BDS seats.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Gwalior, Madhya Pradesh",
+    "image": "./assets/images/Maharana-Pratap-College-of-Dentistry-Resesarch-Centre-Gwalior-Mp.jpg"
+  },
+  {
+    "id": 46,
+    "name": "Mansarovar Dental College (Research Centre)",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "BDS",
+      "BPT"
+    ],
+    "details": "Established 2007–08, offers approximately 100 BDS seats.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/mansarovar-dental-college-kolar-road-bhopal-dental-colleges.avif"
+  },
+  {
+    "id": 47,
+    "name": "Modern Dental College & Research Centre",
+    "city": "Indore",
+    "type": "Private",
+    "courses": [
+      "BDS"
+    ],
+    "details": "Established 1999, offers approximately 100 BDS seats.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Indore, Madhya Pradesh",
+    "image": "./assets/images/modern-dental-college-and-research-centre-gandhi-nagar-indore-dental-colleges.avif"
+  },
+  {
+    "id": 48,
+    "name": "Rishiraj College of Dental Sciences and Research Centre",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "BDS"
+    ],
+    "details": "Established 2006–07, offers approximately 100 BDS seats.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/rishiraj-college-of-dental-science-and-research-centre-medical-colleges.avif"
+  },
+  {
+    "id": 49,
+    "name": "RKDF Dental College and Research Centre",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "BDS",
+      "BPT",
+      "MBBS"
+    ],
+    "details": "Established 2003–04, offers approximately 100 BDS seats.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/RKDF.jpg"
+  },
+  {
+    "id": 50,
+    "name": "Sarvepalli Radhakrishna University",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "BDS"
+    ],
+    "details": "Established 1995, BDS seat count not listed.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/SRU.jpg"
+  },
+  {
+    "id": 51,
+    "name": "Madhya Pradesh Ayurvigyan Vishwavidyalaya",
+    "city": "Jabalpur",
+    "type": "Private",
+    "courses": [
+      "BDS"
+    ],
+    "details": "Established 2013, BDS seat count not listed.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Jabalpur, Madhya Pradesh",
+    "image": "./assets/images/madhya_pradesh_ayurved_college.jpg"
+  },
+  {
+    "id": 52,
+    "name": "SRK University",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private university offering BPT; fees around ₹1.36 Lakhs.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/SRK.jpg"
+  },
+  {
+    "id": 53,
+    "name": "Sri Satya Sai University of Technology & Medical Sciences, Sehore",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private university; BPT fees around ₹1.68 Lakhs.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/SSSUTMS.jpg"
+  },
+  {
+    "id": 54,
+    "name": "LNCT Vidyapeeth University",
+    "city": "Indore",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private university in Indore offering BPT; fees around ₹2.2 Lakhs.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Indore, Madhya Pradesh",
+    "image": "./assets/images/LNCTMC.jpg"
+  },
+  {
+    "id": 55,
+    "name": "Mahaveer Institute of Medical Sciences and Research",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private institute offering BPT; fees around ₹2.4 Lakhs.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/MIMC.jpg"
+  },
+  {
+    "id": 56,
+    "name": "ITM University",
+    "city": "Gwalior",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private university offering BPT; fees around ₹4.05 Lakhs.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Gwalior, Madhya Pradesh",
+    "image": "./assets/images/ITMU.jpeg"
+  },
+  {
+    "id": 57,
+    "name": "AKS University",
+    "city": "Satna",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private university offering BPT; fees around ₹2.58 Lakhs.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Satna, Madhya Pradesh",
+    "image": "./assets/images/aks-university-aksu-satna.avif"
+  },
+  {
+    "id": 58,
+    "name": "Ayushman College",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private paramedical college offering BPT.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/AC.jpg"
+  },
+  {
+    "id": 59,
+    "name": "Balashree Institute of Paramedical Sciences",
+    "city": "Jabalpur",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private paramedical institute offering BPT.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Jabalpur, Madhya Pradesh",
+    "image": "./assets/images/BIPS.jpg"
+  },
+  {
+    "id": 60,
+    "name": "BIMR College of Professional Studies",
+    "city": "Gwalior",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private college offering BPT; fees around ₹2.92 Lakhs.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Gwalior, Madhya Pradesh",
+    "image": "./assets/images/BIMRCPS.avif"
+  },
+  {
+    "id": 61,
+    "name": "Prof Brijmohan Mishra Institute of Medical and Technical Sciences",
+    "city": "Burhanpur",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private institute offering BPT; fees around ₹2.25 Lakhs.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Burhanpur, Madhya Pradesh",
+    "image": "./assets/images/PBMIMTS.webp"
+  },
+  {
+    "id": 62,
+    "name": "Rabindranath Tagore University",
+    "city": "Raisen",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private university offering BPT; fees around ₹2.40 Lakhs.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Raisen, Madhya Pradesh",
+    "image": "./assets/images/rtu.jpg"
+  },
+  {
+    "id": 63,
+    "name": "Rajeev Gandhi College",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private college offering BPT.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/rgc.jpg"
+  },
+  {
+    "id": 64,
+    "name": "Renaissance University",
+    "city": "Indore",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private university offering BPT; fees around ₹3.60 Lakhs.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Indore, Madhya Pradesh",
+    "image": "./assets/images/RNU.jpg"
+  },
+  {
+    "id": 65,
+    "name": "Sri Aurobindo Institute of Allied Health and Paramedical Sciences",
+    "city": "Indore",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private institute offering BPT; fees around ₹4.62 Lakhs.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Indore, Madhya Pradesh",
+    "image": "./assets/images/saiahps.jpg"
+  },
+  {
+    "id": 66,
+    "name": "Sri Satya Sai University of Technology and Medical Sciences",
+    "city": "Sehore",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private university offering BPT; fees around ₹1.89 Lakhs.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Sehore, Madhya Pradesh",
+    "image": "./assets/images/SSSUTMS.jpg"
+  },
+  {
+    "id": 67,
+    "name": "Swami Vivekanand University",
+    "city": "Sagar",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private aided university offering BPT.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Sagar, Madhya Pradesh",
+    "image": "./assets/images/svu.jpeg"
+  },
+  {
+    "id": 68,
+    "name": "Mahakaushal University",
+    "city": "Jabalpur",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private university offering BPT.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Jabalpur, Madhya Pradesh",
+    "image": "./assets/images/mu.avif"
+  },
+  {
+    "id": 69,
+    "name": "SAM Global University",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "BPT"
+    ],
+    "details": "Private university offering BPT; fees around ₹2.65 Lakhs.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/samgu.jpeg"
+  },
+  {
+    "id": 70,
+    "name": "Hahnemann Homoeopathic Medical College",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "BHMS"
+    ],
+    "details": "Established 1965, intake 100, annual fee approx ₹1,25,000.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/hhmc.jpg"
+  },
+  {
+    "id": 71,
+    "name": "Narayan Shree Homoeopathic Medical College",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "BHMS"
+    ],
+    "details": "Established 1999, intake 100, annual fee approx ₹56,000.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/nshmc.webp"
+  },
+  {
+    "id": 72,
+    "name": "Shivang Homoeopathic Medical College",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "BHMS"
+    ],
+    "details": "Established 2001, intake 100, annual fee approx ₹1,10,000.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/shmc.jpg"
+  },
+  {
+    "id": 73,
+    "name": "IGM Homoeopathic Medical College",
+    "city": "Dhar",
+    "type": "Private",
+    "courses": [
+      "BHMS"
+    ],
+    "details": "Established 1998, intake 100.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Dhar, Madhya Pradesh",
+    "image": "./assets/images/igmhmc.webp"
+  },
+  {
+    "id": 74,
+    "name": "Rajiv Gandhi Homoeopathic Medical College and Hospital",
+    "city": "Indore",
+    "type": "Private",
+    "courses": [
+      "BHMS"
+    ],
+    "details": "Established 1994, intake 100.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Indore, Madhya Pradesh",
+    "image": "./assets/images/rghmch.jpg"
+  },
+  {
+    "id": 75,
+    "name": "Sendhwa Homoeopathic Medical College and Hospital",
+    "city": "Sendhwa",
+    "type": "Private",
+    "courses": [
+      "BHMS"
+    ],
+    "details": "Established 2001, intake 100, annual fee approx ₹58,000.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Sendhwa, Madhya Pradesh",
+    "image": "./assets/images/shmch.jpg"
+  },
+  {
+    "id": 76,
+    "name": "Shrimati Kamlaben Raoji Bhai Patel Gujarati Homoeopathic Medical College",
+    "city": "Indore",
+    "type": "Private",
+    "courses": [
+      "BHMS"
+    ],
+    "details": "Established 1999, intake 100.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Indore, Madhya Pradesh",
+    "image": "./assets/images/skrpghmcrc.avif"
+  },
+  {
+    "id": 77,
+    "name": "Sagar Homoeopathic Medical College & Hospital",
+    "city": "Sagar",
+    "type": "Private",
+    "courses": [
+      "BHMS"
+    ],
+    "details": "Established 2002, intake 50.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Sagar, Madhya Pradesh",
+    "image": "./assets/images/shmch.jpg"
+  },
+  {
+    "id": 78,
+    "name": "Sophia Homoeopathic Medical College",
+    "city": "Gwalior",
+    "type": "Private",
+    "courses": [
+      "BHMS"
+    ],
+    "details": "Private college offering BHMS.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Gwalior, Madhya Pradesh",
+    "image": "./assets/images/shmc.jpg"
+  },
+  {
+    "id": 79,
+    "name": "Swami Pranavanand Homeopathic Medical College and Hospital",
+    "city": "Chhatarpur",
+    "type": "Private",
+    "courses": [
+      "BHMS"
+    ],
+    "details": "Private college offering BHMS.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Chhatarpur, Madhya Pradesh",
+    "image": "./assets/images/sphmch.jpg"
+  },
+  {
+    "id": 80,
+    "name": "Mahatma Gandhi Homoeopathic Medical College",
+    "city": "Jabalpur",
+    "type": "Private",
+    "courses": [
+      "BHMS"
+    ],
+    "details": "Private college offering BHMS.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Jabalpur, Madhya Pradesh",
+    "image": "./assets/images/mghmc.webp"
+  },
+  {
+    "id": 81,
+    "name": "Vasundhara Raje Homeopathic Medical College and Hospital",
+    "city": "Gwalior",
+    "type": "Private",
+    "courses": [
+      "BHMS"
+    ],
+    "details": "Private college offering BHMS.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Gwalior, Madhya Pradesh",
+    "image": "./assets/images/vrhmch.jpg"
+  },
+  {
+    "id": 82,
+    "name": "Shri Ramnath Singh Homeopathic Medical College and Hospital",
+    "city": "Bhind",
+    "type": "Private",
+    "courses": [
+      "BHMS"
+    ],
+    "details": "Private college offering BHMS.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhind, Madhya Pradesh",
+    "image": "./assets/images/srshmch.avif"
+  },
+  {
+    "id": 83,
+    "name": "SKRP Gujarati Homoeopathic Medical College and Research Center",
+    "city": "Indore",
+    "type": "Private",
+    "courses": [
+      "BHMS"
+    ],
+    "details": "Private college offering BHMS.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Indore, Madhya Pradesh",
+    "image": "./assets/images/skrpghmcrc.avif"
+  },
+  {
+    "id": 84,
+    "name": "IES University",
+    "city": "Bhopal",
+    "type": "Private",
+    "courses": [
+      "BAMS"
+    ],
+    "details": "Private university offering BAMS (Bachelor of Ayurveda, Medicine and Surgery) with 4.5 years of academics and 1 year compulsory internship. Approved by NCISM and admission through NEET-UG.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Ratibad Main Road, Bhopal, Madhya Pradesh",
+    "image": "./assets/images/iesu.avif"
+  }
+]

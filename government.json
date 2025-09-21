@@ -1,0 +1,379 @@
+[
+  {
+    "id": 1,
+    "name": "All India Institute of Medical Sciences (AIIMS)",
+    "city": "Bhopal",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "BDS",
+      "BPT",
+      "MD/MS",
+      "MDS",
+      "MPT"
+    ],
+    "details": "A premier autonomous medical institution established under the Ministry of Health and Family Welfare.",
+    "contact": "0755-2672327",
+    "email": "director@aiimsbhopal.edu.in",
+    "address": "Saket Nagar, Bhopal, Madhya Pradesh",
+    "image": "./assets/images/AIIMS.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Atal Bihari Vajpayee Government Medical College",
+    "city": "Vidisha",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "MD/MS"
+    ],
+    "details": "A state-run institution providing quality medical education and healthcare services in Vidisha.",
+    "contact": "07592-240550",
+    "email": "info@abvgmcvidisha.org",
+    "address": "Vidisha, Madhya Pradesh",
+    "image": "./assets/images/ABVGMC.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Birsa Munda Government Medical College",
+    "city": "Shahdol",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "BPT",
+      "MD/MS"
+    ],
+    "details": "Recently established government medical college in Shahdol to serve tribal and rural areas.",
+    "contact": "07652-240750",
+    "email": "info@gmcshahdol.edu.in",
+    "address": "Shahdol, Madhya Pradesh",
+    "image": "./assets/images/BMGMC.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Bundelkhand Medical College",
+    "city": "Sagar",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "MD/MS"
+    ],
+    "details": "A well-known government medical college in Bundelkhand region of Madhya Pradesh.",
+    "contact": "07582-236655",
+    "email": "info@bmcsagar.edu.in",
+    "address": "Sagar, Madhya Pradesh",
+    "image": "./assets/images/Bundelkhand-Medical-College-Sagar.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Laxmi Narayan Pandey Government Medical College",
+    "city": "Ratlam",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "MD/MS"
+    ],
+    "details": "A new medical college in Ratlam offering MBBS courses to serve western Madhya Pradesh.",
+    "contact": "07412-240890",
+    "email": "info@gmcratlam.edu.in",
+    "address": "Ratlam, Madhya Pradesh",
+    "image": "./assets/images/DR.LNPGMC.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Gajra Raja Medical College",
+    "city": "Gwalior",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "MD/MS"
+    ],
+    "details": "One of the oldest medical colleges in Madhya Pradesh, established in 1946.",
+    "contact": "0751-2322025",
+    "email": "grmcgwalior@mp.gov.in",
+    "address": "Gwalior, Madhya Pradesh",
+    "image": "./assets/images/Collage GRMC.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Gandhi Medical College",
+    "city": "Bhopal",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "BPT",
+      "MD/MS",
+      "MPT"
+    ],
+    "details": "Established in 1955, it is a leading government medical college in Bhopal.",
+    "contact": "0755-2674321",
+    "email": "gmc_bhopal@mp.gov.in",
+    "address": "Royal Market, Bhopal, Madhya Pradesh",
+    "image": "./assets/images/GMC.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Government Medical College",
+    "city": "Chhindwara",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "MD/MS"
+    ],
+    "details": "Also known as Chhindwara Institute of Medical Sciences, serving eastern Madhya Pradesh.",
+    "contact": "07162-240654",
+    "email": "info@gmcchhindwara.edu.in",
+    "address": "Chhindwara, Madhya Pradesh",
+    "image": "./assets/images/GMCC.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Government Medical College",
+    "city": "Datia",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "MD/MS"
+    ],
+    "details": "Newly established medical college in Datia district.",
+    "contact": "07522-240987",
+    "email": "info@gmcdatia.edu.in",
+    "address": "Datia, Madhya Pradesh",
+    "image": "./assets/images/DMC.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Government Medical College",
+    "city": "Satna",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "MD/MS"
+    ],
+    "details": "A government medical institution catering to Satna and nearby districts.",
+    "contact": "07672-240456",
+    "email": "info@gmcsatna.edu.in",
+    "address": "Satna, Madhya Pradesh",
+    "image": "./assets/images/GMCS.webp"
+  },
+  {
+    "id": 11,
+    "name": "Government Medical College",
+    "city": "Seoni",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "MD/MS"
+    ],
+    "details": "A recently established medical college to provide healthcare and education in Seoni.",
+    "contact": "07692-240789",
+    "email": "info@gmcseoni.edu.in",
+    "address": "Seoni, Madhya Pradesh",
+    "image": "./assets/images/Government-Medical-College-Seoni.webp"
+  },
+  {
+    "id": 12,
+    "name": "Mahatma Gandhi Memorial Medical College (MGM)",
+    "city": "Indore",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "BPT ",
+      "MD/MS"
+    ],
+    "details": "A premier medical institution in Indore, established in 1948.",
+    "contact": "0731-2529690",
+    "email": "mgmcollegeindore@mp.gov.in",
+    "address": "Indore, Madhya Pradesh",
+    "image": "./assets/images/Collage MGMMC.webp"
+  },
+  {
+    "id": 13,
+    "name": "Netaji Subhash Chandra Bose Medical College",
+    "city": "Jabalpur",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "BPT",
+      "MD/MS",
+      "MPT"
+    ],
+    "details": "One of the oldest and largest medical colleges in Central India.",
+    "contact": "0761-2672034",
+    "email": "nscbmcjabalpur@mp.gov.in",
+    "address": "Jabalpur, Madhya Pradesh",
+    "image": "./assets/images/Collage NSCBMC.jpeg"
+  },
+  {
+    "id": 14,
+    "name": "Shrimant Rajmata Vijayaraje Scindia Medical College",
+    "city": "Shivpuri",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "MD/MS"
+    ],
+    "details": "Newly opened government medical college in Shivpuri district.",
+    "contact": "07492-240123",
+    "email": "info@gmcshivpuri.edu.in",
+    "address": "Shivpuri, Madhya Pradesh",
+    "image": "./assets/images/SRVSMC.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Shyam Shah Medical College",
+    "city": "Rewa",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "MD/MS"
+    ],
+    "details": "Established in 1963, it serves the Vindhya region of Madhya Pradesh.",
+    "contact": "07662-240345",
+    "email": "ssmc_rewa@mp.gov.in",
+    "address": "Rewa, Madhya Pradesh",
+    "image": "./assets/images/SSMC.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Sunderlal Patwa Government Medical College",
+    "city": "Mandsaur",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "MD/MS"
+    ],
+    "details": "Government medical college in Mandsaur to enhance healthcare access.",
+    "contact": "07422-240678",
+    "email": "info@gmcmandsaur.edu.in",
+    "address": "Mandsaur, Madhya Pradesh",
+    "image": "./assets/images/SPGMC.webp"
+  },
+  {
+    "id": 17,
+    "name": "Virendra Kumar Sakhlecha Government Medical College",
+    "city": "Neemuch",
+    "type": "Government",
+    "courses": [
+      "MBBS"
+    ],
+    "details": "Recently opened government medical institution in Neemuch district.",
+    "contact": "07423-240321",
+    "email": "info@gmcneemuch.edu.in",
+    "address": "Neemuch, Madhya Pradesh",
+    "image": "./assets/images/VKSGMC.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Government College of Dentistry, Indore",
+    "city": "Indore",
+    "type": "Government",
+    "courses": [
+      "BDS",
+      "MDS"
+    ],
+    "details": "Established in 1960-61, this is the only government dental college in Madhya Pradesh offering the BDS course, with an annual intake of 63 seats.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Indore, Madhya Pradesh",
+    "image": "./assets/images/college-of-dental-sciences-indore.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Madhya Pradesh Medical Science University",
+    "city": "Jabalpur",
+    "type": "Government",
+    "courses": [
+      "MBBS",
+      "BAMS",
+      "BDS",
+      "BPT",
+      "BHMS",
+      "MD/MS (Allopathy)",
+      "MDS",
+      "MD/MS Ayurveda",
+      "MD Homeopathy",
+      "MPT"
+    ],
+    "details": "State medical science university offering BPT courses.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Jabalpur, Madhya Pradesh",
+    "image": "./assets/images/MPMSU.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Mayo College of Paramedical Sciences",
+    "city": "Bhopal",
+    "type": "Government",
+    "courses": [
+      "BPT",
+      "MPT"
+    ],
+    "details": "Government paramedical college offering BPT courses.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/MCPS.png"
+  },
+  {
+    "id": 21,
+    "name": "College of Life Sciences",
+    "city": "Gwalior",
+    "type": "Government",
+    "courses": [
+      "BPT",
+      "MPT"
+    ],
+    "details": "Government paramedical college offering BPT programs.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Gwalior, Madhya Pradesh",
+    "image": "./assets/images/College View of College of Life Sciences Gwalior_Campus-View.avif"
+  },
+  {
+    "id": 22,
+    "name": "Ujjain Institute of Paramedical Sciences and Ujjain College of Physiotherapy",
+    "city": "Ujjain",
+    "type": "Government",
+    "courses": [
+      "BPT",
+      "MPT"
+    ],
+    "details": "Government paramedical college in Ujjain offering BPT.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Ujjain, Madhya Pradesh",
+    "image": "./assets/images/Ujjain Institute of Paramedical Sciences and Ujjain College of Physiotherapy.avif"
+  },
+  {
+    "id": 23,
+    "name": "Government Homeopathic Medical College & Hospital",
+    "city": "Bhopal",
+    "type": "Government",
+    "courses": [
+      "BHMS",
+      "MD Homeopathy"
+    ],
+    "details": "Established in 1990–91, offers BHMS with an intake of approximately 125 seats.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/Government Homeopathic Medical College And Hospital.png"
+  },
+  {
+    "id": 24,
+    "name": "LBS Homoeopathic Medical College",
+    "city": "Bhopal",
+    "type": "Government",
+    "courses": [
+      "BHMS",
+      "MD Homeopathy"
+    ],
+    "details": "Established in 1966, offers BHMS with an intake of approximately 100 seats.",
+    "contact": "N/A",
+    "email": "N/A",
+    "address": "Bhopal, Madhya Pradesh",
+    "image": "./assets/images/LBS-Homoeopathic-Medical-College-Bhopal.webp"
+  }
+]
